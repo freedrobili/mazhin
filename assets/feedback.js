@@ -64,27 +64,16 @@ if (feedbackDialog && typeof feedbackDialog.showModal === 'function') {
   feedbackDialog.addEventListener('close', () => {
     if (!feedbackDialog.open) opener?.focus({ preventScroll: true });
   });
-  initFeedbackForm(feedbackDialog, form, success);
+  initFeedbackForm(form, success);
 }
 
-function initFeedbackForm(dialog, form, success) {
+function initFeedbackForm(form, success) {
   const question = form.elements.question;
   const contact = form.elements.contact;
-  const submit = form.querySelector('.feedback-submit');
   const status = form.querySelector('.feedback-status');
-  const label = submit.textContent;
   form.addEventListener('input', () => { status.textContent = ''; });
-  const errors = {
-    400: 'Проверьте заполненные поля.',
-    429: 'Слишком много попыток. Попробуйте позже или напишите нам в MAX.',
-    503: 'Форма временно недоступна. Напишите нам в MAX.'
-  };
-  const sendError = 'Не удалось подтвердить отправку. Попробуйте ещё раз или напишите нам в MAX.';
-
-  form.addEventListener('submit', async event => {
+  form.addEventListener('submit', event => {
     event.preventDefault();
-    if (submit.disabled) return;
-
     const data = { question: question.value.trim(), contact: contact.value.trim() };
     const hasQuestion = /[^\s\p{Cf}\p{Cc}]/u.test(data.question);
     const hasContact = /[^\s\p{Cf}\p{Cc}]/u.test(data.contact);
@@ -94,55 +83,10 @@ function initFeedbackForm(dialog, form, success) {
       return;
     }
 
-    status.textContent = '';
-    if (location.protocol === 'file:' && form.method === 'post') {
-      status.textContent = 'Для отправки через бота откройте сайт через PHP-сервер.';
-      return;
-    }
-    submit.disabled = true;
-    data.kind = form.elements.kind.value;
-    if (form.method === 'dialog') {
-      const heading = data.kind === 'partnership' ? 'Вопрос о партнёрстве' : 'Вопрос с сайта';
-      try {
-        await navigator.clipboard.writeText([heading, data.question, 'Контакт: ' + data.contact].join('\n\n'));
-        status.textContent = 'Текст скопирован. Вставьте его в чат MAX и отправьте.';
-      } catch {
-        status.textContent = 'Скопируйте вопрос и контакт вручную и отправьте их в MAX.';
-      } finally {
-        submit.disabled = false;
-      }
-      return;
-    }
-
-    submit.textContent = 'Отправляем…';
-
-    const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 15000);
-    try {
-      const response = await fetch(form.action, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(data),
-        signal: controller.signal
-      });
-      if (!response.ok) {
-        status.textContent = errors[response.status] || sendError;
-        return;
-      }
-
-      const result = await response.json();
-      if (result.ok !== true) throw new Error('Unexpected feedback response');
-
-      form.reset();
-      form.hidden = true;
-      success.hidden = false;
-      if (dialog.open) success.focus();
-    } catch {
-      status.textContent = sendError;
-    } finally {
-      clearTimeout(timeout);
-      submit.disabled = false;
-      submit.textContent = label;
-    }
+    // Static Pages preview: keep the entered data in the browser.
+    form.reset();
+    form.hidden = true;
+    success.hidden = false;
+    success.focus();
   });
 }
