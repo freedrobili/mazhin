@@ -14,8 +14,8 @@
   <title>Реконцепция торговых центров — Всё можем</title>
   <link rel="stylesheet" href="assets/fonts/local.css">
   <link rel="stylesheet" href="assets/motion/motion.css">
-  <link rel="stylesheet" href="assets/mazhin.css?v=11">
-  <link rel="stylesheet" href="assets/feedback.css?v=4">
+  <link rel="stylesheet" href="assets/mazhin.css?v=12">
+  <link rel="stylesheet" href="assets/feedback.css?v=5">
   <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
   <link rel="modulepreload" href="assets/moments/moments.js">
   <link rel="modulepreload" href="assets/moments/lib.js">
@@ -51,64 +51,24 @@
           <a href="#consult">Консультации</a>
           <a href="#partners">Партнёры</a>
           <a href="#contacts">Контакты</a>
-          <a class="nav-small-social" href="https://t.me/VM_KOM">Telegram</a>
           <a class="nav-small-social" href="https://www.instagram.com/vm_exp/">Instagram</a>
         </nav>
       </details>
     </div>
   </div>
 </header>
-<div class="feedback-widget" hidden>
-  <button class="btn feedback-trigger" type="button" aria-labelledby="feedback-trigger-label" aria-haspopup="dialog" aria-controls="feedback-dialog" data-feedback-dialog="feedback-dialog">
+<div class="feedback-widget">
+  <a class="btn feedback-trigger" href="https://web.max.ru/21660100" target="_blank" rel="noopener" aria-labelledby="feedback-trigger-label">
     <span class="feedback-invitation" id="feedback-invitation" hidden>Есть вопрос по вашему объекту?</span>
     <span class="feedback-trigger-label" id="feedback-trigger-label">
-      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H9l-6 4V5a1 1 0 0 1 1-1Z"/><path d="M7 9h10m-10 4h7"/></svg>
-      Задать вопрос
+      <img src="assets/img/max-logo.svg" width="20" height="20" alt="">
+      Написать в MAX
     </span>
-  </button>
+  </a>
   <button class="feedback-dismiss" type="button" aria-label="Свернуть подсказку" hidden>
     <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg>
   </button>
 </div>
-<dialog class="feedback-dialog" id="feedback-dialog" aria-labelledby="feedback-title">
-  <div class="feedback-heading">
-    <h2 id="feedback-title">Задать вопрос</h2>
-    <button class="feedback-close" type="button" aria-label="Закрыть окно" autofocus>
-      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg>
-    </button>
-  </div>
-  <div class="feedback-links">
-      <a class="btn" href="https://web.max.ru/21660100" target="_blank" rel="noopener">Написать в MAX</a>
-      <a class="text-link" href="tel:+79022048899" aria-label="Позвонить по номеру +7 (902) 204-88-99">Позвонить</a>
-    </div>
-</dialog>
-<dialog class="feedback-dialog" id="partnership-dialog" aria-labelledby="partnership-title">
-  <div class="feedback-heading">
-    <h2 id="partnership-title">Стать участником экосистемы</h2>
-    <button class="feedback-close" type="button" aria-label="Закрыть окно" autofocus>
-      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg>
-    </button>
-  </div>
-  <form class="feedback-form" method="dialog">
-    <input type="hidden" name="kind" value="partnership">
-    <div class="feedback-field">
-      <label for="partnership-company">О вашей компании</label>
-      <textarea id="partnership-company" name="question" rows="4" maxlength="1500" aria-describedby="partnership-company-hint" data-empty-message="Расскажите о вашей компании." required></textarea>
-      <p class="feedback-note" id="partnership-company-hint">Укажите название, чем занимаетесь и где работаете. Если есть сайт, добавьте ссылку.</p>
-    </div>
-    <div class="feedback-field">
-      <label for="partnership-contact">Как с вами связаться</label>
-      <input id="partnership-contact" name="contact" maxlength="160" aria-describedby="partnership-contact-hint" required>
-      <p class="feedback-note" id="partnership-contact-hint">Укажите телефон, email или контакт в мессенджере.</p>
-    </div>
-    <p class="feedback-note">Скопируйте заявку, вставьте её в чат MAX и отправьте нам.</p>
-    <button class="btn feedback-submit" type="submit">Скопировать заявку</button>
-    <p class="feedback-status" role="status"></p>
-    <div class="feedback-links">
-      <a class="text-link" href="https://web.max.ru/21660100" target="_blank" rel="noopener">Написать в MAX</a>
-    </div>
-  </form>
-</dialog>
 <main id="main" tabindex="-1">
 
 <section class="hero architecture-hero hero--film" data-enter aria-labelledby="hero-h">
@@ -121,7 +81,7 @@
       <div class="architecture-panel">
         <h1 id="hero-h">Реконцепция торговых центров</h1>
         <p class="hero__lead">Работаем с торговыми центрами до 15&nbsp;000 м². Изучаем объект и считаем, какие изменения могут повысить доходность.</p>
-        <div class="actions"><a class="btn" href="https://t.me/VM_KOM">Обсудить объект</a><a class="text-link" href="#case">Посмотреть кейс</a></div>
+        <div class="actions"><a class="btn" href="https://web.max.ru/21660100" target="_blank" rel="noopener">Обсудить объект</a><a class="text-link" href="#case">Посмотреть кейс</a></div>
       </div>
     </div>
   </div>
@@ -272,7 +232,7 @@
           <div class="details-body"><p>Комплексный разбор задачи и вариантов решения.</p><p class="note">12 500 ₽ до встречи. Ещё 12 500 ₽ после встречи, если вы остались довольны.</p></div>
         </details>
       </div>
-      <a class="btn consult-button" href="https://t.me/VM_KOM">Записаться в Telegram</a>
+      <a class="btn consult-button" href="https://web.max.ru/21660100" target="_blank" rel="noopener">Записаться в MAX</a>
     </div>
   </div>
 </section>
@@ -312,7 +272,7 @@
 
     <div class="partners-join">
       <p>Расскажите о вашей компании и о том, в каких проектах вы хотите участвовать.</p>
-      <a class="btn" href="https://web.max.ru/21660100" data-feedback-dialog="partnership-dialog">Стать участником экосистемы</a>
+      <a class="btn" href="https://web.max.ru/21660100" target="_blank" rel="noopener">Стать участником экосистемы</a>
     </div>
   </div>
 </section>
@@ -324,7 +284,7 @@
 <div class="contact-band columns partner-block">
     <div><h3>Для архитекторов и проектировщиков</h3>
       <p class="muted">Работаем с действующими и проектируемыми объектами.</p>
-      <a class="text-link" href="https://t.me/VM_KOM">Обсудить партнёрство</a>
+      <a class="text-link" href="https://web.max.ru/21660100" target="_blank" rel="noopener">Обсудить партнёрство</a>
     </div>
     <ul>
       <li>Анализируем коммерческий потенциал объекта и потоки посетителей.</li>
@@ -354,7 +314,7 @@
 <script src="assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
 <script src="assets/projects.js" defer></script>
 <script src="assets/site.js"></script>
-<script src="assets/feedback.js?v=5" defer></script>
+<script src="assets/feedback.js?v=6" defer></script>
 <script type="module" src="assets/motion/motion.js"></script>
 <script type="module" src="assets/moments/moments.js"></script>
 </body>

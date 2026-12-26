@@ -184,13 +184,19 @@ summary:hover { color: var(--accent); }
 }
 @media (max-width: 520px) {
   :root { --nav-height: 60px; --display-tracking: -.035em; }
-  .site-header .header-actions :is(.header-social--telegram, .header-social--instagram) { display: none; }
+  .site-header .header-actions .header-social--instagram { display: none; }
   .site-header .nav-small-menu .nav-small-social { display: inline-flex; }
   .nav-small-menu a:has(+ .nav-small-social) { border-bottom: 1px solid var(--line); }
   .row { grid-template-columns: 1fr; gap: 6px; padding-block: 14px; }
   .timeline li { gap: 10px; }
   .rates-table th,.rates-table td { font-size: clamp(.75rem, 3.35vw, .875rem); padding-right: 6px; }
   .closing { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+}
+
+@media (max-width: 350px) {
+  .site-header .brand { font-size: 1rem; gap: 6px; }
+  .site-header .brand .brand-mark { width: 24px; }
+  .nav-small summary { gap: 6px; }
 }
 
 [data-design="architecture"] .nav-links { grid-column: 1; grid-row: 1; justify-self: start; gap: clamp(4px, 2.2vw - 16px, 17px); margin-inline-start: -8px; }
