@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="714" height="704" viewBox="-1 -1 714 704" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Монограмма M и V</title>
+  <path fill="#292929" fill-rule="evenodd" d="
+    M 8 0 H 194 Q 198 0 200 4
+    L 356 387 L 512 4 Q 514 0 518 0 H 704
+    C 710 0 713 6 710 11 L 409 697 Q 407 702 403 702
+    H 309 Q 305 702 303 697 L 2 11 C -1 6 2 0 8 0 Z
+
+    M 17 12 H 190 L 350 408 Q 356 420 362 408
+    L 522 12 H 695 L 399 691 H 313 Z
+
+    M 50 12 H 158 L 356 482 L 554 12 H 662
+    L 640 61 H 605 L 588 548 H 668 V 595 H 453.75510204
+    L 474.37755102 548 H 539 L 546 178 L 356 626 L 166 178
+    L 173 548 H 237.62244898 L 258.24489796 595 H 44 V 548 H 124
+    L 107 61 H 72 Z
+  "/>
+</svg>
