@@ -46,6 +46,8 @@ if (feedbackDialog && typeof feedbackDialog.showModal === 'function') {
   const form = feedbackDialog.querySelector('.feedback-form');
   const success = feedbackDialog.querySelector('.feedback-success');
   const close = feedbackDialog.querySelector('.feedback-close');
+  const topic = form.querySelector('#feedback-topic');
+  const pageTopic = document.querySelector('main[data-topic]')?.dataset.topic;
   let opener;
 
   document.querySelectorAll('[aria-controls="feedback-dialog"]').forEach(button => {
@@ -57,6 +59,8 @@ if (feedbackDialog && typeof feedbackDialog.showModal === 'function') {
         form.hidden = false;
       }
       form.elements.kind.value = button.dataset.kind || 'question';
+      topic.textContent = button.dataset.topic || pageTopic || '';
+      topic.hidden = !topic.textContent;
       feedbackDialog.showModal();
     });
   });

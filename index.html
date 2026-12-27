@@ -14,7 +14,8 @@
   <title>Реконцепция торговых центров — Всё можем</title>
   <link rel="stylesheet" href="assets/fonts/local.css">
   <link rel="stylesheet" href="assets/motion/motion.css">
-  <link rel="stylesheet" href="assets/mazhin.css?v=12">
+  <link rel="stylesheet" href="assets/mazhin.css?v=15">
+  <link rel="stylesheet" href="assets/offers.css?v=1">
   <link rel="stylesheet" href="assets/feedback.css?v=6">
   <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
   <link rel="modulepreload" href="assets/moments/moments.js">
@@ -30,7 +31,7 @@
       <img class="brand-mark" src="logo-mv.svg" width="714" height="704" alt="">
       <span class="brand-name">Всё <span>можем</span></span>
     </a>
-    <nav class="nav-links" aria-label="Основная навигация"><a href="#services">Услуги</a><a href="#case">Кейс</a><a href="#pricing">Тарифы</a><a href="#consult">Консультации</a><a href="#partners">Партнёры</a></nav>
+    <nav class="nav-links" aria-label="Основная навигация"><a href="#offers">Услуги</a><a href="#case">Кейс</a><a href="#pricing">Тарифы</a><a href="#consult">Консультации</a><a href="#partners">Партнёры</a></nav>
     <div class="header-actions">
       <a class="header-end" href="#contacts">Контакты</a>
       <a class="header-social" href="https://web.max.ru/21660100" target="_blank" rel="noopener" aria-label="Написать владельцу в MAX" title="Написать владельцу в MAX">
@@ -45,7 +46,7 @@
       <details class="nav-small">
         <summary>Меню</summary>
         <nav class="nav-small-menu" aria-label="Навигация на телефоне">
-          <a href="#services">Услуги</a>
+          <a href="#offers">Услуги</a>
           <a href="#case">Кейс</a>
           <a href="#pricing">Тарифы</a>
           <a href="#consult">Консультации</a>
@@ -80,6 +81,7 @@
     <input type="hidden" name="kind" value="question">
     <div class="feedback-field">
       <label for="feedback-question">Ваш вопрос</label>
+      <p class="feedback-note" id="feedback-topic" hidden></p>
       <textarea id="feedback-question" name="question" rows="3" maxlength="1500" required></textarea>
     </div>
     <div class="feedback-field">
@@ -144,6 +146,57 @@
     <p class="note">Проектная документация, обследования, строительные работы и заселение арендаторов оформляются отдельно.</p>
   </div>
 </details>
+      <a class="text-link" href="#offers">Подобрать услугу</a>
+    </div>
+  </div>
+</section>
+<section class="offers" id="offers" aria-labelledby="offers-heading">
+  <div class="wrap">
+    <h2 id="offers-heading">Услуги и цены</h2>
+    <div class="offer-group">
+      <h3>Для собственников и инвесторов</h3>
+      <ul role="list">
+          <li><a href="services/light.html">
+            <span class="offer-code">LIGHT</span>
+            <span class="offer-task">Найти арендаторов для помещения</span>
+            <span class="offer-rate">от 5 000 ₽ + комиссия</span>
+          </a></li>
+          <li><a href="services/check-up.html">
+            <span class="offer-code">CHECK-UP</span>
+            <span class="offer-task">Выяснить, почему объект теряет доход</span>
+            <span class="offer-rate">250 000 ₽</span>
+          </a></li>
+          <li><a href="services/base.html">
+            <span class="offer-code">BASE</span>
+            <span class="offer-task">Оценить объект перед покупкой или продажей</span>
+            <span class="offer-rate">от 450 000 ₽</span>
+          </a></li>
+          <li><a href="services/standard.html">
+            <span class="offer-code">STANDARD</span>
+            <span class="offer-task">Повысить арендный доход и стоимость объекта</span>
+            <span class="offer-rate">от 750 000 ₽</span>
+          </a></li>
+          <li><a href="services/expert.html">
+            <span class="offer-code">EXPERT</span>
+            <span class="offer-task">Провести реконцепцию или реконструкцию под ключ</span>
+            <span class="offer-rate">от 8 000 000 ₽</span>
+          </a></li>
+      </ul>
+    </div>
+    <div class="offer-group">
+      <h3>Для застройщиков и девелоперов</h3>
+      <ul role="list">
+          <li><a href="services/developer.html">
+            <span class="offer-code">DEVELOPER</span>
+            <span class="offer-task">Спланировать магазины и сервисы в жилом комплексе</span>
+            <span class="offer-rate">1 125 ₽/м² жилья</span>
+          </a></li>
+          <li><a href="services/special.html">
+            <span class="offer-code">SPECIAL</span>
+            <span class="offer-task">Разработать инфраструктуру целого района</span>
+            <span class="offer-rate">Индивидуально</span>
+          </a></li>
+      </ul>
     </div>
   </div>
 </section>
@@ -210,7 +263,9 @@
 </section>
 <section class="section architecture-pricing" id="pricing">
   <div class="wrap">
-    <div class="section-heading"><h2>Стоимость услуг</h2><p>На этапе выхода на общероссийский рынок действуют тарифы на 15% ниже базовых.</p></div>
+    <div class="section-heading"><h2>Тарифы на реконцепцию ТЦ</h2><p>Спецтарифы на реконцепцию торговых центров на 15% ниже базовых. Они действуют на этапе выхода на общероссийский рынок.</p>
+      <a class="text-link" href="#offers">Цены на другие услуги</a>
+    </div>
     <div class="columns">
       <div class="price-feature">
         <h3>Первичная диагностика ТЦ</h3>
@@ -267,35 +322,179 @@
       <p>Объединяем участников рынка коммерческой недвижимости, чтобы они могли напрямую находить заказчиков и исполнителей и запускать совместные проекты.</p>
     </div>
 
-    <div class="partners-grid">
-      <section class="partners-category" aria-labelledby="partners-architects">
-        <h3 id="partners-architects">Архитекторы</h3>
-        <div class="partners-logos">
-          <span class="partners-logo partners-logo--placeholder" aria-hidden="true">Логотип</span>
-          <span class="partners-logo partners-logo--placeholder" aria-hidden="true">Логотип</span>
-          <span class="partners-logo partners-logo--placeholder" aria-hidden="true">Логотип</span>
-        </div>
-      </section>
-      <section class="partners-category" aria-labelledby="partners-builders">
-        <h3 id="partners-builders">Строители</h3>
-        <div class="partners-logos">
-          <span class="partners-logo partners-logo--placeholder" aria-hidden="true">Логотип</span>
-          <span class="partners-logo partners-logo--placeholder" aria-hidden="true">Логотип</span>
-          <span class="partners-logo partners-logo--placeholder" aria-hidden="true">Логотип</span>
-        </div>
-      </section>
-      <section class="partners-category" aria-labelledby="partners-retail">
-        <h3 id="partners-retail">Федеральные торговые сети</h3>
-        <div class="partners-logos">
-          <span class="partners-logo partners-logo--placeholder" aria-hidden="true">Логотип</span>
-          <span class="partners-logo partners-logo--placeholder" aria-hidden="true">Логотип</span>
-          <span class="partners-logo partners-logo--placeholder" aria-hidden="true">Логотип</span>
-        </div>
-      </section>
-    </div>
+    <section class="partners-category partners-category--retail" aria-labelledby="partners-retail">
+      <h3 id="partners-retail">Федеральные торговые сети</h3>
+      <button class="partners-playback" type="button" aria-label="Приостановить движение логотипов" hidden>
+        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" fill="currentColor">
+          <path class="partners-pause" d="M4 2h3v14H4zM11 2h3v14h-3z"/>
+          <path class="partners-play" d="M4 2 16 9 4 16Z"/>
+        </svg>
+      </button>
+      <div class="partners-strip" role="group" aria-labelledby="partners-retail" tabindex="0">
+        <ul class="partners-logos" role="list">
+          <li><span class="partners-logo" role="img" aria-label="Пятёрочка" style="--x: 110; --y: 251"></span></li>
+          <li><span class="partners-logo" role="img" aria-label="Магнит" style="--x: 598; --y: 251"></span></li>
+          <li><span class="partners-logo" role="img" aria-label="Fix Price" style="--x: 1087; --y: 251"></span></li>
+          <li><span class="partners-logo" role="img" aria-label="Красное &amp; Белое" style="--x: 107; --y: 556"></span></li>
+          <li><span class="partners-logo" role="img" aria-label="Апрель" style="--x: 598; --y: 556"></span></li>
+          <li><span class="partners-logo" role="img" aria-label="СберСервис" style="--x: 1087; --y: 556"></span></li>
+          <li><span class="partners-logo" role="img" aria-label="Ермолино" style="--scale: .84; --x: 107; --y: 861"></span></li>
+          <li><span class="partners-logo" role="img" aria-label="Ригла" style="--x: 598; --y: 861"></span></li>
+          <li><span class="partners-logo" role="img" aria-label="Вита" style="--x: 1087; --y: 861"></span></li>
+          <li><span class="partners-logo" role="img" aria-label="Детский мир" style="--scale: 1.1; --x: 107; --y: 1165"></span></li>
+          <li><span class="partners-logo" role="img" aria-label="Додо Пицца" style="--x: 598; --y: 1165"></span></li>
+          <li><span class="partners-logo" role="img" aria-label="ИНВИТРО" style="--x: 1087; --y: 1165"></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="partners-category partners-category--suppliers" aria-labelledby="partners-suppliers">
+      <h3 id="partners-suppliers">Поставщики и производители</h3>
+      <div class="partners-strip" role="group" aria-labelledby="partners-suppliers" tabindex="0">
+        <ul class="partners-logos" role="list">
+          <li><span class="partners-logo" role="img" aria-label="Grand Line" style="--x: 65; --y: 216"></span></li>
+          <li><span class="partners-logo" role="img" aria-label="ТЕХНОНИКОЛЬ" style="--scale: 1.06; --x: 528; --y: 216"></span></li>
+          <li><span class="partners-logo" role="img" aria-label="АЛЮТЕХ" style="--x: 63; --y: 516"></span></li>
+          <li><span class="partners-logo" role="img" aria-label="ЕВРАЗ" style="--x: 528; --y: 514"></span></li>
+          <li><span class="partners-logo" role="img" aria-label="Leroy Merlin" style="--scale: .78; --x: 65; --y: 813"></span></li>
+          <li><span class="partners-logo" role="img" aria-label="Лемана ПРО" style="--scale: .78; --x: 528; --y: 813"></span></li>
+          <li><span class="partners-logo" role="img" aria-label="КНАУФ" style="--scale: .74; --x: 65; --y: 1111"></span></li>
+          <li><span class="partners-logo" role="img" aria-label="Гипсколор" style="--x: 528; --y: 1111"></span></li>
+          <li><span class="partners-logo" role="img" aria-label="Теплант" style="--x: 65; --y: 1444"></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="coop" aria-labelledby="coop-title">
+      <h3 id="coop-title">Как мы можем сотрудничать</h3>
+      <div class="coop-list">
+        <details id="partner-hr" name="partner-programs">
+          <summary><span><strong>HR-компаниям</strong><small>Планируйте подбор персонала до открытия новых магазинов и сервисов.</small></span></summary>
+          <div class="partner-offer">
+            <h4>Что можем делать вместе</h4><ul>
+              <li>Привлечение заказчиков среди собственников коммерческой недвижимости, управляющих, строительных и проектных организаций.</li>
+              <li>Подбор персонала для действующих и потенциальных арендаторов коммерческой недвижимости.</li>
+              <li>Предоставление опережающей информации о планируемых открытиях предприятий и прогнозируемой потребности в персонале.</li>
+              <li>Заблаговременное формирование кадрового резерва для строящихся и реконструируемых объектов.</li>
+              <li>Кадровое сопровождение федеральных и региональных компаний при выходе на новые рынки.</li>
+              <li>Совместная аналитика кадрового потенциала территорий.</li>
+              <li>Взаимное привлечение заказчиков.</li>
+              <li>Реализация совместных коммерческих проектов.</li>
+            </ul>
+            <h4>Что получает партнёр</h4><ul>
+              <li>Расширение клиентской базы.</li>
+              <li>Выход на новые сегменты рынка.</li>
+              <li>Возможность заранее прогнозировать спрос на кадровые услуги.</li>
+              <li>Получение заказов от участников формируемой профессиональной экосистемы коммерческой недвижимости.</li>
+              <li>Формирование долгосрочных отношений с федеральными и региональными заказчиками.</li>
+              <li>Дополнительные конкурентные преимущества и источники дохода.</li>
+            </ul>
+            <p>Предлагаемый формат взаимодействия позволяет не только реагировать на существующий спрос, но и заблаговременно готовиться к будущим кадровым потребностям предприятий.</p>
+            <p class="muted">Формат и условия взаимодействия определяются индивидуально.</p>
+            <button class="btn" type="button" aria-haspopup="dialog" aria-controls="feedback-dialog" data-kind="partnership" data-topic="HR-компаниям">Обсудить партнёрство</button>
+          </div>
+        </details>
+        <details id="partner-builders" name="partner-programs">
+          <summary><span><strong>Строительным компаниям</strong><small>Узнавайте о будущих стройках и находите заказчиков, поставщиков и субподрядчиков.</small></span></summary>
+          <div class="partner-offer">
+            <h4>Что можем делать вместе</h4><ul>
+              <li>Привлечение дополнительных заказчиков на строительство, реконструкцию и ремонт объектов коммерческой недвижимости.</li>
+              <li>Предоставление опережающей информации о перспективных строительных проектах.</li>
+              <li>Содействие в комплектовании строительных бригад и подборе инженерно-технического персонала через профессиональные HR-компании.</li>
+              <li>Подбор архитектурных, проектных и инженерных организаций.</li>
+              <li>Взаимодействие с производителями и поставщиками строительных материалов и оборудования.</li>
+              <li>Содействие в подборе субподрядчиков и привлечении специальной техники.</li>
+              <li>Анализ коммерческого потенциала строящихся объектов и разработка решений по их наиболее эффективному использованию.</li>
+              <li>Привлечение потенциальных арендаторов на этапе проектирования и строительства.</li>
+              <li>Взаимное привлечение заказчиков.</li>
+              <li>Реализация совместных коммерческих проектов.</li>
+            </ul>
+            <h4>Что получает партнёр</h4><ul>
+              <li>Расширение клиентской базы и портфеля заказов.</li>
+              <li>Возможность заблаговременного планирования производственной нагрузки.</li>
+              <li>Содействие в решении кадровых и ресурсных вопросов.</li>
+              <li>Расширение спектра предоставляемых услуг без увеличения административного штата.</li>
+              <li>Дополнительные конкурентные преимущества при работе с заказчиками.</li>
+              <li>Возможность получения дополнительных доходов.</li>
+            </ul>
+            <p>Предлагаемый формат взаимодействия позволяет строительной компании сосредоточиться на своей основной деятельности, используя профессиональные компетенции остальных участников формируемой экосистемы коммерческой недвижимости.</p>
+            <p class="muted">Формат и условия взаимодействия определяются индивидуально.</p>
+            <button class="btn" type="button" aria-haspopup="dialog" aria-controls="feedback-dialog" data-kind="partnership" data-topic="Строительным компаниям">Обсудить партнёрство</button>
+          </div>
+        </details>
+        <details id="partner-architects" name="partner-programs">
+          <summary><span><strong>Архитекторам и проектировщикам</strong><small>Сопоставляйте планировку с требованиями арендаторов и расчётами окупаемости.</small></span></summary>
+          <div class="partner-offer">
+            <h4>Что можем делать вместе</h4><ul>
+              <li>Размещение информации о вашей организации на сайте компании в рамках формируемой профессиональной экосистемы.</li>
+              <li>Дополнительный канал привлечения заказчиков.</li>
+              <li>Прямой доступ к контактам строителей, производителей, поставщиков и других участников экосистемы.</li>
+              <li>Обмен информацией о перспективных проектах.</li>
+              <li>Расчёт экономической эффективности проектных решений, прогнозирование доходности и окупаемости объектов.</li>
+              <li>Использование нашего практического опыта привлечения арендаторов, строительства и эксплуатации коммерческой недвижимости.</li>
+              <li>Совместную реализацию коммерческих проектов.</li>
+            </ul>
+            <p>Такой формат взаимодействия позволит расширить клиентскую базу, усилить конкурентные преимущества и дополнить архитектурные и проектные решения экономическим обоснованием.</p>
+            <p>По запросу подготовим коммерческое задание с учётом требований будущих арендаторов, поможем с зонированием и оценкой затрат.</p>
+            <p class="muted">Формат и условия взаимодействия определяются индивидуально.</p>
+            <button class="btn" type="button" aria-haspopup="dialog" aria-controls="feedback-dialog" data-kind="partnership" data-topic="Архитекторам и проектировщикам">Обсудить партнёрство</button>
+          </div>
+        </details>
+        <details id="partner-management" name="partner-programs">
+          <summary><span><strong>Управляющим компаниям</strong><small>Сокращайте простой помещений и привлекайте арендаторов, сохраняя управление у своей команды.</small></span></summary>
+          <div class="partner-offer">
+            <h4>Что можем делать вместе</h4><ul>
+              <li>Поиск и привлечение арендаторов.</li>
+              <li>Анализ причин низкой доходности и вакантности коммерческих площадей.</li>
+              <li>Разработка решений по увеличению арендного дохода при минимально необходимых вложениях.</li>
+              <li>Реанимация и реконцепция действующих объектов.</li>
+              <li>Доступ к профессиональным контактам строительных, архитектурных, проектных и инженерных организаций, производителей и поставщиков.</li>
+              <li>Возможность прямого взаимодействия с HR-компаниями для кадрового обеспечения управляющей организации, действующих и потенциальных арендаторов.</li>
+              <li>Взаимное привлечение заказчиков.</li>
+              <li>Реализация совместных коммерческих проектов.</li>
+            </ul>
+            <h4>Что получает партнёр</h4><ul>
+              <li>Снижение нагрузки на действующих сотрудников.</li>
+              <li>Дополнительный экспертный и исполнительный ресурс без увеличения штата.</li>
+              <li>Расширение спектра услуг для собственников и арендаторов.</li>
+              <li>Усиление конкурентных преимуществ при привлечении новых арендаторов.</li>
+              <li>Дополнительные коммерческие возможности и источники дохода.</li>
+            </ul>
+            <p>Работаем по согласованным задачам, не вмешиваясь в действующую систему управления и не претендуя на полномочия управляющей компании.</p>
+<p>Основная задача — расширить возможности управляющей организации за счёт практического опыта компании «ВМ» и компетенций участников формируемой нами профессиональной экосистемы.</p>
+            <p class="muted">Формат и условия взаимодействия определяются индивидуально.</p>
+            <button class="btn" type="button" aria-haspopup="dialog" aria-controls="feedback-dialog" data-kind="partnership" data-topic="Управляющим компаниям">Обсудить партнёрство</button>
+          </div>
+        </details>
+        <details id="partner-legal" name="partner-programs">
+          <summary><span><strong>Юристам по банкротству</strong><small>Оценивайте возможности объекта до торгов и помогайте новому владельцу восстановить доходность.</small></span></summary>
+          <div class="partner-offer">
+            <p>При подготовке коммерческой недвижимости к торгам проверяем, почему объект трудно продать. Например, пустующие помещения или устаревшая планировка могут снижать его стоимость. Показываем, как смена арендаторов или назначения здания повлияет на доход нового собственника.</p>
+            <h4>Что можем делать вместе</h4><ul>
+              <li>Комплексная экспертиза проблемных и низколиквидных объектов коммерческой недвижимости.</li>
+              <li>Выявление нереализованного коммерческого потенциала объектов.</li>
+              <li>Разработка стратегий восстановления доходности и повышения ликвидности недвижимости.</li>
+              <li>Реанимация, реконцепция и перепрофилирование объектов с максимальным использованием существующих ресурсов.</li>
+              <li>Расчёт необходимых инвестиций, прогнозирование арендного дохода, рентабельности и сроков окупаемости.</li>
+              <li>Подготовка экономически обоснованных концепций развития объектов, подлежащих реализации в рамках процедур банкротства.</li>
+              <li>Содействие в привлечении потенциальных покупателей и инвесторов.</li>
+              <li>Экспертное сопровождение инвесторов, приобретающих коммерческую недвижимость на торгах.</li>
+              <li>Работа с собственниками, заинтересованными в восстановлении доходности своих объектов и предотвращении дальнейшего ухудшения финансового положения.</li>
+              <li>Взаимное привлечение заказчиков и реализация совместных коммерческих проектов.</li>
+            </ul>
+            <h4>Когда подключаемся</h4><p>Наличие практического опыта строительства, реконструкции, привлечения арендаторов, управления и эксплуатации собственных объектов позволяет нам рассматривать проблемную недвижимость не только как актив, подлежащий реализации, но и как потенциально доходный бизнес.</p>
+<p>Для юридической компании это возможность предложить своим клиентам дополнительные варианты решения имущественных и финансовых вопросов, повысить привлекательность реализуемых активов, расширить спектр услуг и сформировать дополнительные источники дохода.</p>
+<p>Мы можем подключаться на различных этапах: до начала процедуры банкротства, при подготовке имущества к реализации, а также после приобретения объекта новым собственником.</p>
+<p>Работаем по согласованным задачам, не вмешиваясь в юридическое сопровождение процедур банкротства.</p>
+            <p class="muted">Формат и условия взаимодействия определяются индивидуально.</p>
+            <button class="btn" type="button" aria-haspopup="dialog" aria-controls="feedback-dialog" data-kind="partnership" data-topic="Юристам по банкротству">Обсудить партнёрство</button>
+          </div>
+        </details>
+      </div>
+    </section>
 
     <div class="partners-join">
-      <p>Расскажите о вашей компании и о том, в каких проектах вы хотите участвовать.</p>
+      <p>Вашего направления нет в списке? Расскажите, как вы хотите сотрудничать.</p>
       <button class="btn" type="button" aria-haspopup="dialog" aria-controls="feedback-dialog" data-kind="partnership">Стать участником экосистемы</button>
     </div>
   </div>
@@ -305,16 +504,11 @@
 <footer class="closing footer footer--columns">
   <div class="wrap closing-inner">
     
-<div class="contact-band columns partner-block">
+<div class="contact-band partner-block">
     <div><h3>Для архитекторов и проектировщиков</h3>
-      <p class="muted">Работаем с действующими и проектируемыми объектами.</p>
-      <button class="text-link" type="button" aria-haspopup="dialog" aria-controls="feedback-dialog" data-kind="partnership">Обсудить партнёрство</button>
+      <p class="muted">Как учесть требования арендаторов и оценить окупаемость проектных решений.</p>
+      <a class="text-link" href="#partner-architects">Условия партнёрства</a>
     </div>
-    <ul>
-      <li>Анализируем коммерческий потенциал объекта и потоки посетителей.</li>
-      <li>Готовим коммерческое ТЗ с учётом требований будущих арендаторов.</li>
-      <li>Помогаем с зонированием, финансовой моделью и оценкой затрат.</li>
-    </ul>
 </div>
     <div class="closing-body" id="contacts">
     <div class="panorama-rule panorama-rule--footer" aria-hidden="true"></div>
@@ -337,7 +531,7 @@
 <script src="assets/vendor/gsap/gsap.min.js" defer></script>
 <script src="assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
 <script src="assets/projects.js" defer></script>
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=3"></script>
 <script src="assets/feedback.js?v=8" defer></script>
 <script type="module" src="assets/motion/motion.js"></script>
 <script type="module" src="assets/moments/moments.js"></script>
